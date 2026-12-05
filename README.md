@@ -1,6 +1,7 @@
 # Band-Selection Stability and Semantic Segmentation Performance: A Study on Hyperspectral City
 
 [![arXiv](https://img.shields.io/badge/arXiv-2609.31074-b31b1b.svg)](https://arxiv.org/abs/2609.31074)
+[![Views](https://komarev.com/ghpvc/?username=imadalishah&repo=HSIBandSelectionStabilityStudy&label=Views&style=flat&color=blue)](https://github.com/imadalishah/HSIBandSelectionStabilityStudy)
 
 Official code for the paper **"Band-Selection Stability and Semantic Segmentation Performance: A Study on Hyperspectral City"**.
 
