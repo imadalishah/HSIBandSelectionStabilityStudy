@@ -4,9 +4,7 @@
 [![Hyperspectral City v2](https://img.shields.io/badge/Dataset-Hyperspectral%20City%20v2-green?style=flat)](https://pbdl-ws.github.io/pbdl2021/challenge/download.html)
 [![Views](https://komarev.com/ghpvc/?username=imadalishah&repo=HSIBandSelectionStabilityStudy&label=Views&style=flat&color=blue)](https://github.com/imadalishah/HSIBandSelectionStabilityStudy)
 
-Official code for the paper **"Band-Selection Stability and Semantic Segmentation Performance: A Study on Hyperspectral City"**.
-
-This repository provides a PyTorch framework for evaluating hyperspectral band selection strategies for semantic segmentation. It supports multiple segmentation architectures using SMP, configurable band subsets, and automated experimentation across different random seeds and band ablation settings.
+This repository provides a PyTorch framework for evaluating hyperspectral band selection for semantic segmentation. It supports multiple segmentation architectures using SMP, configurable band subsets, and experimentation across different random seeds and band ablation configurations.
 
 ---
 
@@ -16,7 +14,6 @@ The study examines how sensitive hyperspectral band-selection methods are to the
 
 Key findings:
 
-* Sim-LP is the most stable method, and together with JMIM+CSNR gives the best segmentation results.
 * Top-K models remain competitive with the full 128-band baseline (up to +2.01 mIoU and +1.72 mF1) while running 18-22x faster on CPU at K=9.
 * Performance does not rise steadily with K, and stability does not consistently predict segmentation performance, so stability alone is an unreliable guide to downstream results.
 
