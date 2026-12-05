@@ -313,9 +313,9 @@ pip install torch torchvision segmentation-models-pytorch pandas numpy pillow sc
 
 ---
 
-## Citation
+## Acknowledgements
 
-If you use this repository in your research, please cite our paper:
+If you use this repository in your research, please acknowledge the contribution:
 
 ```bibtex
 @misc{li2026bandselection,
@@ -334,15 +334,3 @@ If you use this repository in your research, please cite our paper:
 ## License
 
 This project is released under the MIT License. See [LICENSE](LICENSE) for details.
-
----
-
-## Acknowledgements
-
-This project builds upon, please follow their license and terms of use:
-
-* PyTorch
-* segmentation_models_pytorch
-* NumPy
-* scikit-learn
-* Hyperspectral City V2 dataset
