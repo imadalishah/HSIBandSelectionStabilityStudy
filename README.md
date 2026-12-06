@@ -4,6 +4,9 @@
 [![Hyperspectral City v2](https://img.shields.io/badge/Dataset-Hyperspectral%20City%20v2-green?style=flat)](https://pbdl-ws.github.io/pbdl2021/challenge/download.html)
 [![Views](https://komarev.com/ghpvc/?username=imadalishah&repo=HSIBandSelectionStabilityStudy&label=Views&style=flat&color=blue)](https://github.com/imadalishah/HSIBandSelectionStabilityStudy)
 
+> ⚠️ **The repository is currently being updated**
+>
+
 This repository provides a PyTorch framework for evaluating hyperspectral band selection for semantic segmentation. It supports multiple segmentation architectures using SMP, configurable band subsets, and experimentation across different random seeds and band ablation configurations.
 
 ---
