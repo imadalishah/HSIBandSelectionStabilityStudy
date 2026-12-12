@@ -314,7 +314,6 @@ pip install torch torchvision segmentation-models-pytorch pandas numpy pillow sc
 ---
 
 ## Acknowledgements
-[![Views](https://komarev.com/ghpvc/?username=imadalishah&repo=HSIBandSelectionStabilityStudy&label=Views&style=flat&color=blue)](https://github.com/imadalishah/HSIBandSelectionStabilityStudy)
 
 If you use this repository in your research, please acknowledge the contribution:
 
@@ -333,5 +332,6 @@ If you use this repository in your research, please acknowledge the contribution
 ---
 
 ## License
+[![Views](https://komarev.com/ghpvc/?username=imadalishah&repo=HSIBandSelectionStabilityStudy&label=Views&style=flat&color=blue)](https://github.com/imadalishah/HSIBandSelectionStabilityStudy)
 
 This project is released under the MIT License. See [LICENSE](LICENSE) for details.
